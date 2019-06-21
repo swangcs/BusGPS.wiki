@@ -1,3 +1,8 @@
+## Submission Targets:
+- IEEE Internation Conference on Big Data; 
+- Deadline: 19th August; 
+- [Link](https://cci.drexel.edu/bigdata/bigdata2019/CallPapers.html)
+
 ## References
 - "Time of Arrival Predictability Horizons for Public Bus Routes", SIGSPATIAL WS, 2011
 - "Predicting arrival times of buses using real-time GPS measurements", ITSC, 2012
