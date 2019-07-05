@@ -10,6 +10,7 @@
 - "Learning to Predict Bus Arrival Time From Heterogeneous Measurements via Recurrent Neural Network", IEEE Trans ITS, 2018
 - "A Methodology for Denoising and Generating Bus Infrastructure Data", IEEE Trans ITS, 2015
 - "Trajectory Data Mining: An Overview", ACM Trans IST, 2015
+- "Uncertainty in Bus Arrival Time Predictions- Treating Heteroscedasticity With a Metamodel Approach", IEEE Trans ITS, 2016
 
 ## Datasets
 - Dublin Bus GPS: https://data.smartdublin.ie/dataset/dublin-bus-gps-sample-data-from-dublin-city-council-insight-project
